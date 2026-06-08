@@ -674,10 +674,9 @@ if (!document.getElementById('notepad-app-styles')) {
             padding: 0 8px 8px;
         }
         .notepad-search-input {
-            width: calc(100% - 14px);
-            height: 20px;
+            width: 100%;
+            height: 22px;
             background-color: #ffffff;
-            border: none;
             outline: none;
             padding: 2px 6px;
             font-size: 11px;
@@ -881,12 +880,11 @@ if (!document.getElementById('notepad-app-styles')) {
             margin-left: auto;
         }
         .notepad-folder-select {
-            height: 20px;
+            height: 22px;
             font-size: 10px;
             padding: 1px 2px;
             outline: none;
             background: #ffffff;
-            border: none;
         }
         .notepad-warning-bar {
             background-color: #fff9c4;
@@ -910,8 +908,7 @@ if (!document.getElementById('notepad-app-styles')) {
             flex-shrink: 0;
         }
         .notepad-title-input {
-            width: calc(100% - 16px);
-            border: none;
+            width: 100%;
             outline: none;
             font-size: 13px;
             font-weight: bold;
@@ -936,9 +933,8 @@ if (!document.getElementById('notepad-app-styles')) {
             overflow: hidden;
         }
         .notepad-body-textarea {
-            width: calc(100% - 18px);
-            height: calc(100% - 18px);
-            border: none;
+            width: 100%;
+            height: 100%;
             outline: none;
             resize: none;
             padding: 8px;
