@@ -107,7 +107,7 @@ class GmailApp {
     async loadEmails() {
         let cached = null;
         try {
-            cached = localStorage.getItem('win93_gmail_db_v7');
+            cached = localStorage.getItem('win93_gmail_db_v8');
         } catch (e) {
             console.warn("Could not read from localStorage:", e);
         }
@@ -148,7 +148,7 @@ class GmailApp {
 
     saveToCache() {
         try {
-            localStorage.setItem('win93_gmail_db_v7', JSON.stringify(this.emails));
+            localStorage.setItem('win93_gmail_db_v8', JSON.stringify(this.emails));
         } catch (e) {
             console.warn("Could not write to localStorage:", e);
         }
