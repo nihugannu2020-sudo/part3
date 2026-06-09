@@ -503,8 +503,8 @@ const SystemOS = {
                 <div class="dialog-icon">ℹ️</div>
                 <div style="line-height: 1.5; font-size: 9px;">
                     <strong>Welcome to Windows 93!</strong><br><br>
-                    An interactive retro web OS replica with draggable windows, virtual file system, and vintage aesthetics.<br><br>
-                    Please complete the feedback survey on the right sidebar!
+                    This is Sam's computer interface. Here you need to look for hidden clues while also using your prior knowledge about Sam all of which will guide you to solve the questions.<br><br>
+                    Please complete the quiz on the right sidebar carefully!
                 </div>
             </div>
             <div class="dialog-buttons">
